@@ -98,7 +98,7 @@ You can also use subfolders:
 Init-Film will ask you what subfolders you want to transcode.  
 
 ## Supported codecs
-### Windows:
+### Windows
 | codec preset | hwaccel | vcodec     | acodec | b:v | pix_fmt | other               |
 | ------------ | ------- | ---------- | ------ | --- | ------- | ------------------- |
 | h264         | auto    | libx264    | copy   | 2M  | yuv422p | -preset verryfast   |
@@ -109,7 +109,7 @@ Init-Film will ask you what subfolders you want to transcode.
 | prores-proxy | auto    | prores     | copy   | n/a | yuv422p | -profile 0          |
 | prores-proxy | auto    | prores     | copy   | n/a | yuv422p | -profile 1          |
 
-### Linux:
+### Linux
 | codec preset | hwaccel | vcodec     | acodec | b:v | pix_fmt | other                        |
 | ------------ | ------- | ---------- | ------ | --- | ------- | ---------------------------- |
 | h264         | auto    | libx264    | copy   | 2M  | yuv422p | -preset verryfast            |
@@ -120,7 +120,7 @@ Init-Film will ask you what subfolders you want to transcode.
 | prores-proxy | auto    | prores     | copy   | n/a | yuv422p | -profile 0                   |
 | prores-proxy | auto    | prores     | copy   | n/a | yuv422p | -profile 1                   |
 
-### MacOS:
+### MacOS
 | codec preset | hwaccel | vcodec  | acodec | b:v | pix_fmt | other                         |
 | ------------ | ------- | ------- | ------ | --- | ------- | ----------------------------- |
 | h264         | auto    | libx264 | copy   | 2M  | yuv422p | -preset verryfast -allow_sw 1 |
