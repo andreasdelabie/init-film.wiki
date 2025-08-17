@@ -131,6 +131,18 @@ Init-Film will ask you what subfolders you want to transcode.
 
 Disclaimer: MacOS presets have (for now) only been tested on a VM  
 
+## Hardware acceleration
+- [Nvidia support matrix](https://developer.nvidia.com/video-encode-and-decode-gpu-support-matrix-new)
+- [AMD support matrix](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/GPU%20and%20APU%20HW%20Features%20and%20Support)
+- [Intel support matrix](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/GPU%20and%20APU%20HW%20Features%20and%20Support)
+- MacOS wil automatically use `videotoolbox` if supported.
+
+### Disclaimer
+Hardware acceleration is kinda tricky to test on ALL hardware and ALL platforms.  
+It might work, it might not... `¯\_(ツ)_/¯`  
+Try to install the right drivers for your hardware and OS (Google/ChatGPT is your friend), or try another video format.  
+Especially 10-bit footage could be tricky on older hardware.
+
 
 # Copy project title to clipboard  
 After you have entered the project title, it will automatically get copied to your clipboard.  
