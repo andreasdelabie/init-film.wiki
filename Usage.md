@@ -134,7 +134,7 @@ Disclaimer: MacOS presets have (for now) only been tested on a VM
 ## Hardware acceleration
 - [Nvidia support matrix](https://developer.nvidia.com/video-encode-and-decode-gpu-support-matrix-new)
 - [AMD support matrix](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/GPU%20and%20APU%20HW%20Features%20and%20Support)
-- [Intel support matrix](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/GPU%20and%20APU%20HW%20Features%20and%20Support)
+- [Intel support matrix](https://github.com/intel/media-driver?tab=readme-ov-file#decodingencoding-features)
 - MacOS wil automatically use `videotoolbox` if supported.
 
 ### Disclaimer
