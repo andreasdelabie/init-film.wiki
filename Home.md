@@ -6,7 +6,7 @@ Then Init-Film was made for you!
 By filmmakers, for filmmakers ;)  
 
 
-### Key features  
+## Key features  
 - ♥️ Supports Windows, Linux, and macOS
 - ✅ Dynamically create folder structures by selecting options from a list  
 - 🖋️ Use custom folder names  
@@ -14,4 +14,5 @@ By filmmakers, for filmmakers ;)
 - [✨](https://github.com/andreasdelabie/init-film/?tab=readme-ov-file#configuration) Customize the prefix style to your preference!
 - [📋](https://github.com/andreasdelabie/init-film/?tab=readme-ov-file#copy-project-title-to-clipboard) Auto copies the project title to your clipboard
 - [🖱️](https://github.com/andreasdelabie/init-film/?tab=readme-ov-file#add-shortcut-to-windows-context-menu-right-click-menu) Start a new project by right-clicking in a folder and selecting "Start Init-Film Project" *(Windows only)*  
-### ->>[Watch showcase](https://www.youtube.com/watch?v=QheWe-1PqUM)<<-  
+
+->>[Watch showcase](https://www.youtube.com/watch?v=QheWe-1PqUM)<<-  
