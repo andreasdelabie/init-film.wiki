@@ -1,6 +1,6 @@
 # DISCLAIMER!
-This documentation is written for [v1.4.0](https://github.com/andreasdelabie/init-film/milestone/1), which is now still in the testing phase.  
-For current documentation, please consult the [README](https://github.com/andreasdelabie/init-film/blob/main/README.md).  
+This documentation is written for [v1.4.0](https://github.com/andreasdelabie/init-film/milestone/1) , which is now still in the testing phase.  
+For current documentation, please consult the [README](https://github.com/andreasdelabie/init-film/blob/main/README.md) .  
 
 ---
 
@@ -79,7 +79,7 @@ CUSTOM-FOLDER
 Use `init-film create-proxies <path_to_footage_folder>` to automatically create proxies for your current project.  
 Use `--codec or -c` to select a codec preset. (see [supported codecs](#supported-codecs))  
 Use `--resolution or -r` to select a resolution. (ex. `1280x720`, `1920x1080`, `3840x2160`, ...)  
-You can also set default values in the [configuration](#configuration).  
+You can also set default values in the [configuration](#configuration) .  
 
 For the script to work properly, you at least need the following folder structure:  
 ```
@@ -146,7 +146,7 @@ Especially 10-bit footage could be tricky on older hardware.
 
 # Copy project title to clipboard  
 After you have entered the project title, it will automatically get copied to your clipboard.  
-On Linux, you may have to install a clipboard manager like [xclip](https://github.com/astrand/xclip).  
+On Linux, you may have to install a clipboard manager like [xclip](https://github.com/astrand/xclip) .  
 - Debian/Ubuntu based systems: `sudo apt install xclip`  
 - Arch/Manjaro based systems: `sudo pacman -S xclip`  
 - Fedora based systems: `sudo dnf install xclip`  
