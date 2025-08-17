@@ -1,6 +1,6 @@
 # DISCLAIMER!
 This documentation is written for [v1.4.0](https://github.com/andreasdelabie/init-film/milestone/1), which is now still in the testing phase.  
-For current documentation, please consult the [README](https://github.com/andreasdelabie/init-film/blob/main/README.md)  
+For current documentation, please consult the [README](https://github.com/andreasdelabie/init-film/blob/main/README.md).  
 
 ---
 
