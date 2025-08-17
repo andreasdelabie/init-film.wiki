@@ -1,5 +1,5 @@
 # DISCLAIMER!
-This documentation is written for v1.4.0, which is now still in the testing phase.  
+This documentation is written for [v1.4.0](https://github.com/andreasdelabie/init-film/milestone/1), which is now still in the testing phase.  
 For current documentation, please consult the [README](https://github.com/andreasdelabie/init-film/blob/main/README.md)  
 
 ---
@@ -79,7 +79,7 @@ CUSTOM-FOLDER
 Use `init-film create-proxies <path_to_footage_folder>` to automatically create proxies for your current project.  
 Use `--codec or -c` to select a codec preset. (see [supported codecs](#supported-codecs))  
 Use `--resolution or -r` to select a resolution. (ex. `1280x720`, `1920x1080`, `3840x2160`, ...)  
-You can also set default values in the [configuration](#configuration)  
+You can also set default values in the [configuration](#configuration).  
 
 For the script to work properly, you at least need the following folder structure:  
 ```
@@ -108,7 +108,7 @@ Init-Film will ask you what subfolders you want to transcode.
 | h264-intel   | auto    | h264_qsv   | copy   | 2M  | nv12    |                     |
 | dnxhr        | auto    | dnxhd      | copy   | 2M  | yuv422p | -profile:v dnxhr_lb |
 | prores-proxy | auto    | prores     | copy   | n/a | yuv422p | -profile 0          |
-| prores-proxy | auto    | prores     | copy   | n/a | yuv422p | -profile 1          |
+| prores-lt    | auto    | prores     | copy   | n/a | yuv422p | -profile 1          |
 
 ### Linux
 | codec preset | hwaccel | vcodec     | acodec | b:v | pix_fmt | other                        |
@@ -119,7 +119,7 @@ Init-Film will ask you what subfolders you want to transcode.
 | h264-intel   | auto    | h264_vaapi | copy   | 2M  | nv12    | -hwaccel_output_format vaapi |
 | dnxhr        | auto    | dnxhd      | copy   | 2M  | yuv422p | -profile:v dnxhr_lb          |
 | prores-proxy | auto    | prores     | copy   | n/a | yuv422p | -profile 0                   |
-| prores-proxy | auto    | prores     | copy   | n/a | yuv422p | -profile 1                   |
+| prores-lt    | auto    | prores     | copy   | n/a | yuv422p | -profile 1                   |
 
 ### MacOS
 | codec preset | hwaccel | vcodec  | acodec | b:v | pix_fmt | other                         |
@@ -127,9 +127,9 @@ Init-Film will ask you what subfolders you want to transcode.
 | h264         | auto    | libx264 | copy   | 2M  | yuv422p | -preset verryfast -allow_sw 1 |
 | dnxhr        | auto    | dnxhd   | copy   | 2M  | yuv422p | -profile:v dnxhr_lb           |
 | prores-proxy | auto    | prores  | copy   | n/a | yuv444p | -profile 0 -allow_sw 1        |
-| prores-proxy | auto    | prores  | copy   | n/a | yuv444p | -profile 1 -allow_sw 1        |
+| prores-lt    | auto    | prores  | copy   | n/a | yuv444p | -profile 1 -allow_sw 1        |
 
-Disclaimer: MacOS presets have (for now) only been tested on a VM
+Disclaimer: MacOS presets have (for now) only been tested on a VM  
 
 
 # Copy project title to clipboard  
