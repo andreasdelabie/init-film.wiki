@@ -29,10 +29,11 @@ Use `pip install --upgrade init-film` to update to the latest version of init-fi
 ## Uninstalling:  
 Use `pip uninstall init-film` to fully uninstall init-film from your system.  
 
+---
 
 ## Error: externally-managed-environment
 ![image](https://github.com/user-attachments/assets/71cae57b-8baf-4a1f-b0ac-3bbf978bff38)  
-### ->>[Watch YouTube tutorial](https://www.youtube.com/watch?v=zIhZOOvApuQ)<<-  
+[Watch YouTube tutorial](https://www.youtube.com/watch?v=zIhZOOvApuQ)  
 ### Before installing:  
 1. Make sure you have any of the Python versions specified on the [general README](https://github.com/andreasdelabie/init-film/blob/main/README.md) page.  
 2. Install `pipx` using the instructions for your OS on their [GitHub repository](https://github.com/pypa/pipx).  
