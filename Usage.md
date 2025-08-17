@@ -80,6 +80,7 @@ Use `init-film create-proxies <path_to_footage_folder>` to automatically create 
 Use `--codec or -c` to select a codec preset. (see [supported codecs](#supported-codecs))  
 Use `--resolution or -r` to select a resolution. (ex. `1280x720`, `1920x1080`, `3840x2160`, ...)  
 You can also set default values in the [configuration](#configuration)  
+
 For the script to work properly, you at least need the following folder structure:  
 ```
 1. FOOTAGE
