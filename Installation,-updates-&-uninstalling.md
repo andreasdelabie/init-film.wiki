@@ -17,7 +17,7 @@ Use `pip install init-film` to install the latest version of init-film.
 
 ## Method 2 (from source)  
 [Watch YouTube tutorial](https://www.youtube.com/watch?v=oiKy_RU5WHE)  
-1. Download the repo by using `git clone https://github.com/andreasdelabie/init-film` or download the zip folder from the [releases](https://github.com/andreasdelabie/init-film/releases).  
+1. Download the repo by using `git clone https://github.com/andreasdelabie/init-film` or download the zip folder from the [releases](https://github.com/andreasdelabie/init-film/releases) .  
 2. Navigate to the folder by using `cd [path to folder]` or using a file explorer.  
 3. Use `pip install .` to install the script.  
 
@@ -37,15 +37,15 @@ Use `pip uninstall init-film` to fully uninstall init-film from your system.
 [Watch YouTube tutorial](https://www.youtube.com/watch?v=zIhZOOvApuQ)  
 
 ## Before installing  
-1. Make sure you have any of the Python versions specified in the [Above table](#before-installing).  
-2. Install `pipx` using the instructions for your OS on their [GitHub repository](https://github.com/pypa/pipx).  
+1. Make sure you have any of the Python versions specified in the [Above table](#before-installing) .  
+2. Install `pipx` using the instructions for your OS on their [GitHub repository](https://github.com/pypa/pipx) .  
 
 ## Installation  
 ### Method 1 (from PyPi)  
 Use `pipx install init-film` to install the latest version of init-film.  
 
 ### Method 2 (from source)  
-1. Download the repo by using `git clone https://github.com/andreasdelabie/init-film` or download the zip folder from the [releases](https://github.com/andreasdelabie/init-film/releases).  
+1. Download the repo by using `git clone https://github.com/andreasdelabie/init-film` or download the zip folder from the [releases](https://github.com/andreasdelabie/init-film/releases) .  
 2. Navigate to the folder by using `cd [path to folder]` or using a file explorer.  
 3. Use `pipx install .` to install the script.  
 
