@@ -25,7 +25,7 @@ Folder names can't contain spaces (with the exception of the project name). Inst
 - Use `init-film config set-number-style <style>` to set the number style to `default` (1. PROJECT FILES) or `double` (01. PROJECT FILES).  
 - Use `init-film config set-separator-style <style>` to set the separator style to `dot` (default), `underscore`, `parenthesis`, or `space`.  
 - Use `init-film config set-templates-path` to set the template path to `python` (`.../site-packages/initfilm/templates`) or a custom path (ex. `C:/Users/Spielberg/Videos/templates`). Make sure to <ins>ALWAYS USE FORWARD SLASHES</ins>!  
-- Use `init-film config set-proxy-codec` to set the default proxy codec to `h264`, `h264-nvidia`, `h264-amd`, `dnxhr`, `prores-proxy` or `prores-lt`.
+- Use `init-film config set-proxy-codec` to set the default proxy codec to `h264`, `h264-nvidia`, `h264-amd`, `h264-intel`, `dnxhr`, `prores-proxy` or `prores-lt`.
 - Use `init-film config set-proxy-resolution` to set the default proxy resolution (ex. `1280x720`, `1920x1080`, `3840x2160`, ...).
 - Use `init-film config show` to print the current configuration and the path to the `config.json` file.  
 
@@ -75,7 +75,63 @@ CUSTOM-FOLDER
 ```
 
 
-# Copy project title to clipboard
+# Create proxies
+Use `init-film create-proxies <path_to_footage_folder>` to automatically create proxies for your current project.  
+Use `--codec or -c` to select a codec preset. (see [supported codecs](#supported-codecs))  
+Use `--resolution or -r` to select a resolution. (ex. `1280x720`, `1920x1080`, `3840x2160`, ...)  
+You can also set default values in the [configuration](#configuration)  
+For the script to work properly, you at least need the following folder structure:  
+```
+1. FOOTAGE
+  1. RAW
+  2. PROXIES
+```
+You can also use subfolders:  
+```
+1. FOOTAGE
+  1. RAW
+    1. A-CAM
+    2. B-CAM
+    99. SORT LATER
+  2. PROXIES
+```
+Init-Film will ask you what subfolders you want to transcode.  
+
+## Supported codecs
+### Windows:
+| codec preset | hwaccel | vcodec     | acodec | b:v | pix_fmt | other               |
+| ------------ | ------- | ---------- | ------ | --- | ------- | ------------------- |
+| h264         | auto    | libx264    | copy   | 2M  | yuv422p | -preset verryfast   |
+| h264-nvidia  | cuda    | h264_nvenc | copy   | 2M  | yuv422p | -preset p1 -tune ll |
+| h264-amd     | auto    | h264_amf   | copy   | 2M  | yuv422p |                     |
+| h264-intel   | auto    | h264_qsv   | copy   | 2M  | nv12    |                     |
+| dnxhr        | auto    | dnxhd      | copy   | 2M  | yuv422p | -profile:v dnxhr_lb |
+| prores-proxy | auto    | prores     | copy   | n/a | yuv422p | -profile 0          |
+| prores-proxy | auto    | prores     | copy   | n/a | yuv422p | -profile 1          |
+
+### Linux:
+| codec preset | hwaccel | vcodec     | acodec | b:v | pix_fmt | other                        |
+| ------------ | ------- | ---------- | ------ | --- | ------- | ---------------------------- |
+| h264         | auto    | libx264    | copy   | 2M  | yuv422p | -preset verryfast            |
+| h264-nvidia  | cuda    | h264_nvenc | copy   | 2M  | yuv422p | -preset p1 -tune ll          |
+| h264-amd     | auto    | h264_vaapi | copy   | 2M  | nv12    | -hwaccel_output_format vaapi |
+| h264-intel   | auto    | h264_vaapi | copy   | 2M  | nv12    | -hwaccel_output_format vaapi |
+| dnxhr        | auto    | dnxhd      | copy   | 2M  | yuv422p | -profile:v dnxhr_lb          |
+| prores-proxy | auto    | prores     | copy   | n/a | yuv422p | -profile 0                   |
+| prores-proxy | auto    | prores     | copy   | n/a | yuv422p | -profile 1                   |
+
+### MacOS:
+| codec preset | hwaccel | vcodec  | acodec | b:v | pix_fmt | other                         |
+| ------------ | ------- | ------- | ------ | --- | ------- | ----------------------------- |
+| h264         | auto    | libx264 | copy   | 2M  | yuv422p | -preset verryfast -allow_sw 1 |
+| dnxhr        | auto    | dnxhd   | copy   | 2M  | yuv422p | -profile:v dnxhr_lb           |
+| prores-proxy | auto    | prores  | copy   | n/a | yuv444p | -profile 0 -allow_sw 1        |
+| prores-proxy | auto    | prores  | copy   | n/a | yuv444p | -profile 1 -allow_sw 1        |
+
+Disclaimer: MacOS presets have (for now) only been tested on a VM
+
+
+# Copy project title to clipboard  
 After you have entered the project title, it will automatically get copied to your clipboard.  
 On Linux, you may have to install a clipboard manager like [xclip](https://github.com/astrand/xclip).  
 - Debian/Ubuntu based systems: `sudo apt install xclip`  
