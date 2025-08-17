@@ -6,7 +6,7 @@ Then Init-Film was made for you!
 By filmmakers, for filmmakers ;)  
 
 
-### Key features:  
+### Key features  
 - ♥️ Supports Windows, Linux, and macOS
 - ✅ Dynamically create folder structures by selecting options from a list  
 - 🖋️ Use custom folder names  
