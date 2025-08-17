@@ -1,0 +1,88 @@
+## DISCLAIMER!
+This documentation is written for v1.4.0, which is now still in the testing phase.  
+For current documentation, please consult the [README](https://github.com/andreasdelabie/init-film/blob/main/README.md)  
+
+---
+
+[Watch showcase](https://www.youtube.com/watch?v=QheWe-1PqUM)  
+
+
+## Basic usage:  
+Use the CLI command `init-film` in any folder to start a new film/video project.  
+
+
+## Help:  
+Use `init-film --help` or `init-film -h` to show the help screen.  
+You can also use this on other commands (ex. `init-film config --help`).  
+
+
+## Custom folder names:  
+Folder names can't contain spaces (with the exception of the project name). Instead use a `-` or `_`.  
+
+
+## Configuration:  
+- Use `init-film config set-prefix-visibility <option>` to set the prefix to `visible` (default) or `hidden`.
+- Use `init-film config set-number-style <style>` to set the number style to `default` (1. PROJECT FILES) or `double` (01. PROJECT FILES).  
+- Use `init-film config set-separator-style <style>` to set the separator style to `dot` (default), `underscore`, `parenthesis`, or `space`.  
+- Use `init-film config set-templates-path` to set the template path to `python` (`.../site-packages/initfilm/templates`) or a custom path (ex. `C:/Users/Spielberg/Videos/templates`). Make sure to <ins>ALWAYS USE FORWARD SLASHES</ins>!  
+- Use `init-film config set-proxy-codec` to set the default proxy codec to `h264`, `h264-nvidia`, `h264-amd`, `dnxhr`, `prores-proxy` or `prores-lt`.
+- Use `init-film config set-proxy-resolution` to set the default proxy resolution (ex. `1280x720`, `1920x1080`, `3840x2160`, ...).
+- Use `init-film config show` to print the current configuration and the path to the `config.json` file.  
+
+
+## Templates:  
+Put your template files in the relative template folders (use `init-film config show-config` to show the location).  
+Init-Film will automatically detect them and let you select them when creating a new project.  
+### Example:  
+If I use the following folder structure:  
+```
+1. PROJECT FILES
+  1. PREMIERE PRO
+  2. AFTER EFFECTS
+2. ASSETS
+  1. LOGOS
+  2. GRAPHICS
+3. FOOTAGE
+4. AUDIO
+  1. SFX
+  2. MUSIC
+5. EXPORT
+6. CUSTOM-FOLDER
+```
+I put the template files in the templates folder like this:  
+```
+PROJECT FILES
+  PREMIERE PRO
+    YouTube_Video_Preset.prproj
+  AFTER EFFECTS
+    Animation_Preset.aep
+ASSETS
+  LOGOS
+    Logo1.png
+    Logo2.jpg
+  GRAPHICS
+    Explosion.mov
+    Title.ai
+AUDIO
+  SFX
+    Explosion.wav
+    Whoosh.mp3
+  MUSIC
+    Theme_Song.wav
+    Outro_Song.wav
+CUSTOM-FOLDER
+  Custom_Folder_Template_File.docx
+```
+
+
+## Copy project title to clipboard:
+After you have entered the project title, it will automatically get copied to your clipboard.  
+On Linux, you may have to install a clipboard manager like [xclip](https://github.com/astrand/xclip).  
+- Debian/Ubuntu based systems: `sudo apt install xclip`  
+- Arch/Manjaro based systems: `sudo pacman -S xclip`  
+- Fedora based systems: `sudo dnf install xclip`  
+
+
+## Add shortcut to Windows context menu (right click menu):  
+- Use `init-film config add-shortcut` to add Init-Film to your Windows context menu.  
+- Use `init-film config remove-shortcut` to remove it.  
