@@ -100,34 +100,34 @@ Init-Film will ask you what subfolders you want to transcode.
 
 ## Supported codecs
 ### Windows
-| codec preset | hwaccel | vcodec     | acodec | b:v | pix_fmt | other               |
+| codec        | hwaccel | vcodec     | acodec | b:v | pix_fmt | other               |
 | ------------ | ------- | ---------- | ------ | --- | ------- | ------------------- |
-| h264         | auto    | libx264    | copy   | 2M  | yuv422p | -preset verryfast   |
-| h264-nvidia  | cuda    | h264_nvenc | copy   | 2M  | yuv422p | -preset p1 -tune ll |
-| h264-amd     | auto    | h264_amf   | copy   | 2M  | yuv422p |                     |
+| h264         | auto    | libx264    | copy   | 2M  | yuv420p | -preset verryfast   |
+| h264-nvidia  | cuda    | h264_nvenc | copy   | 2M  | yuv420p | -preset p1 -tune ll |
+| h264-amd     | auto    | h264_amf   | copy   | 2M  | yuv420p |                     |
 | h264-intel   | auto    | h264_qsv   | copy   | 2M  | nv12    |                     |
-| dnxhr        | auto    | dnxhd      | copy   | 2M  | yuv422p | -profile:v dnxhr_lb |
-| prores-proxy | auto    | prores     | copy   | n/a | yuv422p | -profile 0          |
-| prores-lt    | auto    | prores     | copy   | n/a | yuv422p | -profile 1          |
+| dnxhr        | auto    | dnxhd      | copy   | 2M  | yuv420p | -profile:v dnxhr_lb |
+| prores-proxy | auto    | prores     | copy   | n/a | yuv420p | -profile 0          |
+| prores-lt    | auto    | prores     | copy   | n/a | yuv420p | -profile 1          |
 
 ### Linux
-| codec preset | hwaccel | vcodec     | acodec | b:v | pix_fmt | other                        |
+| codec        | hwaccel | vcodec     | acodec | b:v | pix_fmt | other                        |
 | ------------ | ------- | ---------- | ------ | --- | ------- | ---------------------------- |
-| h264         | auto    | libx264    | copy   | 2M  | yuv422p | -preset verryfast            |
-| h264-nvidia  | cuda    | h264_nvenc | copy   | 2M  | yuv422p | -preset p1 -tune ll          |
+| h264         | auto    | libx264    | copy   | 2M  | yuv420p | -preset verryfast            |
+| h264-nvidia  | cuda    | h264_nvenc | copy   | 2M  | yuv420p | -preset p1 -tune ll          |
 | h264-amd     | auto    | h264_vaapi | copy   | 2M  | nv12    | -hwaccel_output_format vaapi |
 | h264-intel   | auto    | h264_vaapi | copy   | 2M  | nv12    | -hwaccel_output_format vaapi |
-| dnxhr        | auto    | dnxhd      | copy   | 2M  | yuv422p | -profile:v dnxhr_lb          |
-| prores-proxy | auto    | prores     | copy   | n/a | yuv422p | -profile 0                   |
-| prores-lt    | auto    | prores     | copy   | n/a | yuv422p | -profile 1                   |
+| dnxhr        | auto    | dnxhd      | copy   | 2M  | yuv420p | -profile:v dnxhr_lb          |
+| prores-proxy | auto    | prores     | copy   | n/a | yuv420p | -profile 0                   |
+| prores-lt    | auto    | prores     | copy   | n/a | yuv420p | -profile 1                   |
 
 ### MacOS
-| codec preset | hwaccel | vcodec  | acodec | b:v | pix_fmt | other                         |
-| ------------ | ------- | ------- | ------ | --- | ------- | ----------------------------- |
-| h264         | auto    | libx264 | copy   | 2M  | yuv422p | -preset verryfast -allow_sw 1 |
-| dnxhr        | auto    | dnxhd   | copy   | 2M  | yuv422p | -profile:v dnxhr_lb           |
-| prores-proxy | auto    | prores  | copy   | n/a | yuv444p | -profile 0 -allow_sw 1        |
-| prores-lt    | auto    | prores  | copy   | n/a | yuv444p | -profile 1 -allow_sw 1        |
+| codec        | hwaccel | vcodec              | acodec | b:v | pix_fmt | other                         |
+| ------------ | ------- | ------------------- | ------ | --- | ------- | ----------------------------- |
+| h264         | auto    | h264_videotoolbox   | copy   | 2M  | yuv420p | -preset verryfast -allow_sw 1 |
+| dnxhr        | auto    | dnxhd               | copy   | 2M  | yuv420p | -profile:v dnxhr_lb           |
+| prores-proxy | auto    | prores_videotoolbox | copy   | n/a | nv12    | -profile 0 -allow_sw 1        |
+| prores-lt    | auto    | prores_videotoolbox | copy   | n/a | nv12    | -profile 1 -allow_sw 1        |
 
 Disclaimer: MacOS presets have (for now) only been tested on a VM  
 
