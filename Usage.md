@@ -1,9 +1,3 @@
-# DISCLAIMER!
-This documentation is written for [v1.4.0](https://github.com/andreasdelabie/init-film/milestone/1) , which is now still in the testing phase.  
-For current documentation, please consult the [README](https://github.com/andreasdelabie/init-film/blob/main/README.md) .  
-
----
-
 [Watch showcase](https://www.youtube.com/watch?v=QheWe-1PqUM)  
 
 
@@ -130,6 +124,12 @@ Init-Film will ask you what subfolders you want to transcode.
 | prores-lt    | auto    | prores_videotoolbox | copy   | n/a | nv12    | -profile 1 -allow_sw 1        |
 
 Disclaimer: MacOS presets have (for now) only been tested on a VM  
+
+### Custom codec presets
+1. Locate the init-film directory using `init-film config show` (it should show the absolute path at the top).
+2. Open `ffmpeg_presets.json` (should be in the same directory as `config.json`).
+3. Add your custom preset, using the existing as reference.
+4. Custom presets will now be listed in the `--help` pages, and `Select codec` dialog.
 
 ## Hardware acceleration
 - [Nvidia support matrix](https://developer.nvidia.com/video-encode-and-decode-gpu-support-matrix-new)
