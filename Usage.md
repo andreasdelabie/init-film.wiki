@@ -120,12 +120,12 @@ Init-Film will ask you what subfolders you want to transcode.
 ### MacOS
 | codec        | hwaccel | vcodec              | acodec | b:v | pix_fmt | other                         |
 | ------------ | ------- | ------------------- | ------ | --- | ------- | ----------------------------- |
-| h264         | auto    | h264_videotoolbox   | copy   | 2M  | yuv420p | -preset verryfast -allow_sw 1 |
-| dnxhr        | auto    | dnxhd               | copy   | 2M  | yuv420p | -profile:v dnxhr_lb           |
-| prores-proxy | auto    | prores_videotoolbox | copy   | n/a | nv12    | -profile 0 -allow_sw 1        |
-| prores-lt    | auto    | prores_videotoolbox | copy   | n/a | nv12    | -profile 1 -allow_sw 1        |
+| h264         | n/a    | h264_videotoolbox   | copy   | 2M  | yuv420p | -preset verryfast -allow_sw 1 |
+| dnxhr        | n/a    | dnxhd               | copy   | 2M  | yuv420p | -profile:v dnxhr_lb           |
+| prores-proxy | n/a    | prores_videotoolbox | copy   | n/a | nv12    | -profile 0 -allow_sw 1        |
+| prores-lt    | n/a    | prores_videotoolbox | copy   | n/a | nv12    | -profile 1 -allow_sw 1        |
 
-Disclaimer: MacOS presets have (for now) only been tested on a VM.  
+Disclaimer: MacOS presets have (for now) only been tested on a VM and an M4 MacBook Pro.  
 
 ### Custom codec presets
 1. Locate the init-film directory using `init-film config show` (it should show the absolute path at the top).  
