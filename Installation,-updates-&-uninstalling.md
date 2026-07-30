@@ -2,8 +2,8 @@
 Make sure you have any of the following [Python](https://www.python.org/) versions installed (tested with tox):  
 | Version                                                             | Comments               |
 | ------------------------------------------------------------------- | ---------------------- |
-| **[3.14](https://www.python.org/downloads/release/python-3143/)**   | recommended            |
-| [3.13](https://www.python.org/downloads/release/python-31312/)       |                        |
+| **[3.14](https://www.python.org/downloads/release/python-3146/)**   | recommended            |
+| [3.13](https://www.python.org/downloads/release/python-31314/)       |                        |
 | [3.12](https://www.python.org/downloads/release/python-31210/)      |                        |
 | [3.11](https://www.python.org/downloads/release/python-3119/)       |                        |
 | [3.10](https://www.python.org/downloads/release/python-31011/)      |                        |
