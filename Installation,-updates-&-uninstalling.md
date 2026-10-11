@@ -2,12 +2,11 @@
 Make sure you have any of the following [Python](https://www.python.org/) versions installed (tested with tox):  
 | Version                                                           | Comments    |
 | ----------------------------------------------------------------- | ----------- |
-| [3.15](https://www.python.org/downloads/release/python-3150rc3)   | testing     |
-| **[3.14](https://www.python.org/downloads/release/python-3148/)** | recommended |
+| **[3.15](https://www.python.org/downloads/release/python-3150)**  | recommended |
+| [3.14](https://www.python.org/downloads/release/python-3148/)     |             |
 | [3.13](https://www.python.org/downloads/release/python-31316/)    |             |
 | [3.12](https://www.python.org/downloads/release/python-31210/)    |             |
 | [3.11](https://www.python.org/downloads/release/python-3119/)     |             |
-| [3.10](https://www.python.org/downloads/release/python-31011/)    |             |
 
 
 # Installation  
